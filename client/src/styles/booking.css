@@ -1,0 +1,255 @@
+
+.booking-page {
+    width: 100%;
+}
+
+.booking-back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 23px;
+    color: #64748b;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.booking-back-link:hover {
+    color: #159e9c;
+}
+
+.booking-heading {
+    margin-bottom: 25px;
+}
+
+.booking-heading h1 {
+    margin: 0 0 9px;
+    color: #153b65;
+    font-size: 28px;
+}
+
+.booking-heading p {
+    margin: 0;
+    color: #718096;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.booking-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.7fr) minmax(260px, 0.8fr);
+    align-items: start;
+    gap: 22px;
+}
+
+.booking-form,
+.booking-summary {
+    padding: 25px;
+    border: 1px solid #e8edf3;
+    border-radius: 13px;
+    background: #ffffff;
+}
+
+.booking-form h2 {
+    margin: 0 0 23px;
+    color: #153b65;
+    font-size: 18px;
+}
+
+.booking-field {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-bottom: 19px;
+}
+
+.booking-field label {
+    color: #35465a;
+    font-size: 13px;
+    font-weight: 650;
+}
+
+.booking-field select,
+.booking-field textarea,
+.booking-input-icon input {
+    width: 100%;
+    min-width: 0;
+    padding: 12px 13px;
+    border: 1px solid #dfe6ee;
+    border-radius: 8px;
+    outline: none;
+    color: #35465a;
+    background: #ffffff;
+    font: inherit;
+    font-size: 13px;
+}
+
+.booking-field select {
+    height: 45px;
+}
+
+.booking-field textarea {
+    resize: vertical;
+    line-height: 1.6;
+}
+
+.booking-field select:focus,
+.booking-field textarea:focus,
+.booking-input-icon:focus-within {
+    border-color: #159e9c;
+}
+
+.booking-input-icon {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-left: 12px;
+    border: 1px solid #dfe6ee;
+    border-radius: 8px;
+    color: #159e9c;
+}
+
+.booking-input-icon input {
+    border: none;
+    outline: none;
+}
+
+.optional-label {
+    margin-left: 7px;
+    color: #94a3b8;
+    font-size: 11px;
+    font-weight: 400;
+}
+
+.booking-submit-button {
+    width: 100%;
+    min-height: 46px;
+    border: none;
+    border-radius: 8px;
+    color: #ffffff;
+    background: #159e9c;
+    cursor: pointer;
+    font: inherit;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.booking-submit-button:hover {
+    background: #117f7e;
+}
+
+.booking-submit-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.booking-note {
+    margin: 13px 0 0;
+    color: #8793a3;
+    font-size: 11px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.booking-summary-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    margin-bottom: 16px;
+    border-radius: 13px;
+    color: #159e9c;
+    background: #e8f6f5;
+}
+
+.booking-summary h3 {
+    margin: 0 0 19px;
+    color: #153b65;
+    font-size: 17px;
+}
+
+.booking-summary-name {
+    margin: 0 0 5px;
+    color: #153b65;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.booking-summary-specialty {
+    margin: 0;
+    color: #159e9c;
+    font-size: 13px;
+}
+
+.booking-summary-placeholder,
+.booking-summary-footnote {
+    color: #7b8797;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.booking-summary-divider {
+    height: 1px;
+    margin: 18px 0;
+    background: #edf0f4;
+}
+
+.booking-summary-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 14px;
+    font-size: 12px;
+}
+
+.booking-summary-row span {
+    color: #718096;
+}
+
+.booking-summary-row strong {
+    color: #153b65;
+    text-align: right;
+}
+
+.booking-alert {
+    margin-bottom: 18px;
+    padding: 12px 14px;
+    border-radius: 8px;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.booking-alert-error {
+    color: #a52822;
+    background: #fff1f0;
+}
+
+.booking-alert-success {
+    color: #16734f;
+    background: #eaf8f0;
+}
+
+.booking-alert a {
+    display: inline-block;
+    margin-top: 5px;
+    color: #117f7e;
+    font-weight: 700;
+}
+
+@media (max-width: 800px) {
+    .booking-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 550px) {
+    .booking-heading h1 {
+        font-size: 24px;
+    }
+
+    .booking-form,
+    .booking-summary {
+        padding: 19px;
+    }
+}

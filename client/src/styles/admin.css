@@ -1,0 +1,471 @@
+.admin-dashboard {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.page-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.page-eyebrow {
+    color: #159e9c;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.page-heading h1 {
+    color: #153b65;
+    font-size: 26px;
+    letter-spacing: -0.7px;
+    margin: 8px 0;
+}
+
+.page-heading p {
+    color: #8290a1;
+    font-size: 13px;
+    margin: 0;
+}
+
+.today-date {
+    color: #63758a;
+    font-size: 12px;
+    background: #ffffff;
+    border: 1px solid #e7edf3;
+    border-radius: 7px;
+    padding: 11px 14px;
+}
+
+/* STATISTICS */
+
+.dashboard-stat-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 17px;
+}
+
+.stat-card {
+    background: #ffffff;
+    border: 1px solid #e9eef4;
+    border-radius: 10px;
+    padding: 21px 18px;
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    min-width: 0;
+}
+
+.stat-icon {
+    width: 43px;
+    height: 43px;
+    flex-shrink: 0;
+    border-radius: 9px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.stat-icon.blue {
+    background: #eaf2ff;
+    color: #3675c8;
+}
+
+.stat-icon.teal {
+    background: #e5f7f5;
+    color: #159e9c;
+}
+
+.stat-icon.purple {
+    background: #f1ecff;
+    color: #8062ca;
+}
+
+.stat-icon.orange {
+    background: #fff2e5;
+    color: #db8b37;
+}
+
+.stat-details {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    gap: 7px;
+}
+
+.stat-details span {
+    font-size: 11px;
+    color: #78889a;
+}
+
+.stat-details strong {
+    font-size: 25px;
+    line-height: 1;
+    color: #153b65;
+}
+
+.stat-details small {
+    color: #95a1af;
+    font-size: 10px;
+}
+
+/* PANELS */
+
+.admin-secondary-grid,
+.admin-recent-grid {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 18px;
+}
+
+.panel {
+    background: #ffffff;
+    border: 1px solid #e9eef4;
+    border-radius: 10px;
+    padding: 22px;
+    min-width: 0;
+}
+
+.panel-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 22px;
+    color: #159e9c;
+}
+
+.panel-heading h3 {
+    color: #203750;
+    font-size: 14px;
+    margin: 0 0 7px;
+}
+
+.panel-heading p {
+    color: #8997a7;
+    font-size: 11px;
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* APPOINTMENT SUMMARY */
+
+.appointment-status-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 17px;
+}
+
+.appointment-status-grid > div {
+    display: grid;
+    grid-template-columns: 9px 1fr auto;
+    align-items: center;
+    gap: 9px;
+    font-size: 12px;
+    color: #78889a;
+}
+
+.appointment-status-grid strong {
+    color: #203750;
+    font-size: 14px;
+}
+
+.summary-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+}
+
+.pending-dot {
+    background: #e7a33f;
+}
+
+.approved-dot {
+    background: #159e9c;
+}
+
+.completed-dot {
+    background: #3988d7;
+}
+
+.declined-dot {
+    background: #dc6868;
+}
+
+.cancelled-dot {
+    background: #9ba6b3;
+}
+
+/* ACCOUNT SUMMARY */
+
+.account-summary-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px 0;
+    border-bottom: 1px solid #eef1f5;
+}
+
+.account-summary-row:last-child {
+    border-bottom: none;
+}
+
+.account-summary-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.patient-summary-icon {
+    color: #3675c8;
+    background: #eaf2ff;
+}
+
+.doctor-summary-icon {
+    color: #159e9c;
+    background: #e5f7f5;
+}
+
+.account-summary-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.account-summary-info strong {
+    color: #34465c;
+    font-size: 12px;
+}
+
+.account-summary-info span {
+    color: #95a1af;
+    font-size: 10px;
+}
+
+.account-summary-row > strong {
+    color: #153b65;
+    font-size: 17px;
+}
+
+/* TABLE */
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.dashboard-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 760px;
+}
+
+.dashboard-table th {
+    text-align: left;
+    color: #8492a3;
+    background: #f7f9fc;
+    padding: 13px 12px;
+    font-size: 10px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.dashboard-table td {
+    padding: 15px 12px;
+    border-bottom: 1px solid #edf1f5;
+    color: #526478;
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+.dashboard-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.dashboard-table td:first-child {
+    color: #203750;
+    font-weight: 600;
+}
+
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    padding: 5px 9px;
+    font-size: 9px;
+    font-weight: 700;
+    text-transform: capitalize;
+    white-space: nowrap;
+}
+
+.status-pending {
+    background: #fff4df;
+    color: #b7791f;
+}
+
+.status-approved,
+.status-active {
+    background: #e5f7ef;
+    color: #21845a;
+}
+
+.status-completed {
+    background: #eaf2ff;
+    color: #3675c8;
+}
+
+.status-declined,
+.status-inactive {
+    background: #ffeded;
+    color: #c34d4d;
+}
+
+.status-cancelled {
+    background: #eef1f4;
+    color: #697889;
+}
+
+.empty-table {
+    text-align: center;
+    padding: 30px !important;
+    color: #98a4b1 !important;
+    font-weight: 400 !important;
+}
+
+/* RECENT USERS */
+
+.recent-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.recent-item {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 13px 0;
+    border-bottom: 1px solid #eef1f5;
+    min-width: 0;
+}
+
+.recent-item:last-child {
+    border-bottom: none;
+}
+
+.recent-avatar {
+    width: 37px;
+    height: 37px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.patient-avatar {
+    background: #eaf2ff;
+    color: #3675c8;
+}
+
+.doctor-avatar {
+    background: #e5f7f5;
+    color: #159e9c;
+}
+
+.recent-item-info {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.recent-item-info strong {
+    color: #34465c;
+    font-size: 11px;
+}
+
+.recent-item-info span {
+    color: #95a1af;
+    font-size: 10px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.empty-list {
+    color: #98a4b1;
+    font-size: 12px;
+    padding: 15px 0;
+}
+
+.dashboard-loading,
+.dashboard-error {
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 10px;
+    color: #63758a;
+    font-size: 13px;
+}
+
+.dashboard-error {
+    color: #b42318;
+}
+
+.dashboard-error button {
+    border: none;
+    border-radius: 6px;
+    padding: 10px 15px;
+    background: #153b65;
+    color: #ffffff;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1150px) {
+    .dashboard-stat-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 850px) {
+    .admin-secondary-grid,
+    .admin-recent-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 550px) {
+    .page-heading h1 {
+        font-size: 21px;
+    }
+
+    .dashboard-stat-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .stat-card {
+        padding: 17px;
+    }
+
+    .panel {
+        padding: 17px;
+    }
+
+    .appointment-status-grid {
+        gap: 15px 10px;
+    }
+}

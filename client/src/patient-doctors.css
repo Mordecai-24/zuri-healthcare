@@ -1,0 +1,282 @@
+
+.patient-doctors-page {
+    width: 100%;
+    color: #243449;
+}
+
+.patient-doctors-header {
+    margin-bottom: 25px;
+}
+
+.patient-doctors-eyebrow {
+    color: #159e9c;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.patient-doctors-header h1 {
+    margin: 7px 0;
+    color: #153b65;
+    font-size: 27px;
+}
+
+.patient-doctors-header p {
+    max-width: 600px;
+    margin: 0;
+    color: #7a899a;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.patient-doctors-search-area {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.patient-doctors-search {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: min(500px, 100%);
+    padding: 0 13px;
+    border: 1px solid #dfe6ee;
+    border-radius: 9px;
+    background: #fff;
+    color: #8493a3;
+}
+
+.patient-doctors-search input {
+    width: 100%;
+    height: 44px;
+    border: 0;
+    outline: none;
+    background: transparent;
+    color: #243449;
+    font-size: 13px;
+}
+
+.patient-doctors-count {
+    color: #7b8999;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+.patient-doctors-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.patient-doctor-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 20px;
+    border: 1px solid #e8edf3;
+    border-radius: 12px;
+    background: #fff;
+    transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.patient-doctor-card:hover {
+    border-color: #cbdde9;
+    transform: translateY(-2px);
+}
+
+.patient-doctor-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 17px;
+}
+
+.patient-doctor-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 54px;
+    height: 54px;
+    border-radius: 12px;
+    background: #edf4fc;
+    color: #245b91;
+}
+
+.patient-doctor-available {
+    padding: 6px 10px;
+    border-radius: 20px;
+    background: #e9f8f2;
+    color: #16865c;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.patient-doctor-information {
+    flex: 1;
+}
+
+.patient-doctor-information h2 {
+    margin: 0 0 6px;
+    color: #153b65;
+    font-size: 17px;
+}
+
+.patient-doctor-specialty {
+    display: inline-block;
+    margin-bottom: 15px;
+    color: #159e9c;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.patient-doctor-detail {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    margin: 9px 0;
+    color: #718196;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.patient-doctor-detail svg {
+    flex-shrink: 0;
+    color: #8798a9;
+}
+
+.patient-doctor-bio {
+    display: -webkit-box;
+    overflow: hidden;
+    margin: 13px 0 18px;
+    color: #7b8999;
+    font-size: 12px;
+    line-height: 1.6;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+}
+
+.patient-doctor-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 18px;
+    padding-top: 15px;
+    border-top: 1px solid #edf1f5;
+}
+
+.patient-doctor-fee span {
+    display: block;
+    margin-bottom: 5px;
+    color: #8a97a5;
+    font-size: 10px;
+}
+
+.patient-doctor-fee strong {
+    color: #153b65;
+    font-size: 14px;
+}
+
+.patient-doctor-card-footer button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 10px 13px;
+    border: 0;
+    border-radius: 8px;
+    background: #159e9c;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.patient-doctor-card-footer button:hover {
+    background: #118987;
+}
+
+.patient-doctors-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 250px;
+    padding: 30px;
+    border: 1px solid #e8edf3;
+    border-radius: 12px;
+    background: #fff;
+    color: #96a3b1;
+    text-align: center;
+}
+
+.patient-doctors-state h3 {
+    margin: 13px 0 5px;
+    color: #43566b;
+    font-size: 16px;
+}
+
+.patient-doctors-state p {
+    max-width: 430px;
+    margin: 5px 0;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.patient-doctors-error {
+    color: #c34444;
+}
+
+.patient-doctors-error button {
+    margin-top: 13px;
+    padding: 9px 15px;
+    border: 0;
+    border-radius: 7px;
+    background: #153b65;
+    color: #fff;
+    cursor: pointer;
+}
+
+.patient-doctors-spinner {
+    animation: patient-doctors-spin 1.2s linear infinite;
+}
+
+@keyframes patient-doctors-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (max-width: 1100px) {
+    .patient-doctors-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 650px) {
+    .patient-doctors-header h1 {
+        font-size: 23px;
+    }
+
+    .patient-doctors-search-area {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .patient-doctors-search {
+        width: 100%;
+    }
+
+    .patient-doctors-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .patient-doctor-card {
+        padding: 17px;
+    }
+}
